@@ -4,7 +4,7 @@ A web app that predicts whether a breast tumor is **benign** or **malignant** fr
 
 > For educational purposes only. Not medical advice or a diagnosis.
 
-**Live demo:** [add your Streamlit link here]
+Live Demo: https://breastcancerdetection-purna.streamlit.app/
 
 ## How it works
 - Input: 30 numeric tumor features (mean, standard error and worst values of radius, texture, perimeter, area, smoothness, compactness, concavity, concave points, symmetry and fractal dimension).
@@ -14,17 +14,19 @@ A web app that predicts whether a breast tumor is **benign** or **malignant** fr
 - Interface: Streamlit.
 
 ## Model performance
-Evaluated on a held-out test set of 114 samples (20% split):
+
+Evaluated on a validation/test split of 114 samples (20% split):
 
 | Metric | Value |
 |---|---|
-| Test accuracy | 98.25% (112 of 114) |
+| Evaluation accuracy | 98.25% (112 of 114) |
 | Benign correctly identified | 71 of 72 |
 | Malignant correctly identified | 41 of 42 |
 
-The test set is small, and it was also used as the validation set for early stopping, so the accuracy may be slightly optimistic. In a medical setting, a missed malignant case (false negative) matters most; this model missed 1 of 42.
+**Limitation:** The same 114-sample split was also used as validation data for early stopping. Therefore, this evaluation is not an independent test, and the reported accuracy may be optimistic. This model is an educational demonstration and is not intended for medical diagnosis.
 
 Dataset: Wisconsin Diagnostic Breast Cancer dataset (569 samples, 30 features).
+
 
 ## Run locally
 ```bash
